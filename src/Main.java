@@ -50,7 +50,7 @@ public class Main {
         emp1.joinProject(project, 15);
 
         // Студент
-        Student student = new Student("Нагулина А. В.");
+        Student student = new Student("Костин А. К.");
         if (course.isAvailable()) {
             course.addStudent(student);
             lecturer.notifyNewStudent(student);
